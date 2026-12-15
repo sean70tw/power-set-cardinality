@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you cite this work, please use the following citation metadata."
+title: "On the Cardinality of the Power Set of a Finite Set: A Proof via the Binomial Theorem"
+type: other
+authors:
+  - family-names: Lynn
+    given-names: Sean
+version: "0.9.2"
+repository-code: "https://github.com/sean70tw/power-set-cardinality"
+abstract: >-
+  This expository paper investigates the cardinality and
+  combinatorial structure of the power set of a finite set
+  within the von Neumann-type axiomatic framework adopted
+  by Pinter. By partitioning the power set into pairwise
+  disjoint levels according to the cardinalities of its
+  subsets, the cardinality of the power set is derived
+  by applying the binomial theorem. This result provides
+  a combinatorial verification of Cantor's theorem in
+  the case of finite sets.
+keywords:
+  - Set theory
+  - Power set
+  - Cardinality
+  - Finite sets
+  - Binomial theorem
+  - Combinatorics
+  - Cantor's theorem

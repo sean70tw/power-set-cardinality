@@ -1,0 +1,49 @@
+# ========================================
+# LaTeX temporary and auxiliary files
+# ========================================
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex
+*.synctex.gz
+*.xdv
+*.dvi
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.idx
+*.ind
+*.ilg
+*.nav
+*.snm
+*.vrb
+
+# ========================================
+# Generated documents and archives
+# ========================================
+*.pdf
+*.zip
+
+# ========================================
+# Build directories
+# ========================================
+/build/
+/out/
+
+# ========================================
+# VS Code local settings
+# ========================================
+.vscode/
+
+# ========================================
+# Operating system files
+# ========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
