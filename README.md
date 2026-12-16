@@ -7,7 +7,9 @@ Sean Lynn
 ## Project Status
 
 - Current version: 1.0.0
-- Publication status: Pending publication
+- Publication status: Published
+- Publication date: December 17, 2026
+- Publication type: Preprint
 - Document type: Expository mathematical paper
 - Language: English
 
@@ -39,6 +41,7 @@ Set theory, power set, cardinality, finite sets, binomial theorem, combinatorics
 | `.gitattributes` | Git file attribute configuration |
 | `README.md` | Repository documentation |
 | `CITATION.cff` | Citation metadata |
+| `LICENSE` | License information |
 
 ## Compilation Environment
 
@@ -57,16 +60,21 @@ GitHub Releases are used to distribute versioned release files. Zenodo is used f
 
 The project uses project-level (Concept DOI) and release-level (Version DOI) identifiers through Zenodo.
 
-- Concept DOI: `10.5281/zenodo.25253834`
-- Version DOI (1.0.0): `10.5281/zenodo.25253835`
+- Concept DOI: [10.5281/zenodo.25253834](https://doi.org/10.5281/zenodo.25253834)
+- Version DOI (1.0.0): [10.5281/zenodo.25253835](https://doi.org/10.5281/zenodo.25253835)
 
-The Version DOI has been reserved, and the Concept DOI is based on the associated parent record ID. DOI registration and resolution are pending publication.
+Version 1.0.0 was officially published on December 17, 2026. Both DOI identifiers have been verified to resolve successfully.
+
+The publication PDF and LaTeX source archive are available through the following platforms:
+
+- [Zenodo Publication Record](https://zenodo.org/records/25253835)
+- [GitHub Release v1.0.0](https://github.com/sean70tw/power-set-cardinality/releases/tag/v1.0.0)
 
 ## Citation
 
-Citation metadata is maintained in `CITATION.cff`. Once published, cite the Version DOI for this specific version and use the Concept DOI to identify the work across versions.
+Citation metadata is maintained in `CITATION.cff`.
 
-## License
+When citing this specific version, use the Version DOI. When referring to the work across its versions, use the Concept DOI.
 
 ## License
 
