@@ -6,8 +6,8 @@ Sean Lynn
 
 ## Project Status
 
-- Current version: 0.9.2
-- Publication status: Pre-release
+- Current version: 1.0.0
+- Publication status: Pending publication
 - Document type: Expository mathematical paper
 - Language: English
 
@@ -38,6 +38,7 @@ Set theory, power set, cardinality, finite sets, binomial theorem, combinatorics
 | `.gitignore` | Git file exclusion rules |
 | `.gitattributes` | Git file attribute configuration |
 | `README.md` | Repository documentation |
+| `CITATION.cff` | Citation metadata |
 
 ## Compilation Environment
 
@@ -50,18 +51,31 @@ Set theory, power set, cardinality, finite sets, binomial theorem, combinatorics
 
 The LaTeX source files and repository documentation are maintained using Git and GitHub.
 
-Formal versions of the paper are intended to be distributed through GitHub Releases.
+GitHub Releases are used to distribute versioned release files. Zenodo is used for formal public archiving and DOI registration.
 
 ## DOI and Archiving
 
-The project is intended to support both project-level (Concept DOI) and release-level (Version DOI) identifiers through Zenodo.
+The project uses project-level (Concept DOI) and release-level (Version DOI) identifiers through Zenodo.
 
-DOI information will be added upon registration.
+- Concept DOI: `10.5281/zenodo.25253834`
+- Version DOI (1.0.0): `10.5281/zenodo.25253835`
+
+The Version DOI has been reserved, and the Concept DOI is based on the associated parent record ID. DOI registration and resolution are pending publication.
 
 ## Citation
 
-Formal citation metadata will be maintained in `CITATION.cff`.
+Citation metadata is maintained in `CITATION.cff`. Once published, cite the Version DOI for this specific version and use the Concept DOI to identify the work across versions.
 
 ## License
 
-Licensing terms will be specified prior to formal publication.
+## License
+
+Copyright © 2026 Sean Lynn.
+
+This work, including the paper and its LaTeX source files,
+is licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0).
+
+https://creativecommons.org/licenses/by/4.0/
+
+See the [LICENSE](LICENSE) file for the full license text.

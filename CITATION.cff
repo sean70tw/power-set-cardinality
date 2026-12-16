@@ -1,11 +1,17 @@
 cff-version: 1.2.0
-message: "If you cite this work, please use the following citation metadata."
+message: "If you cite this work after publication, please use the following citation metadata."
 title: "On the Cardinality of the Power Set of a Finite Set: A Proof via the Binomial Theorem"
 type: other
 authors:
   - family-names: Lynn
     given-names: Sean
-version: "0.9.2"
+version: "1.0.0"
+doi: "10.5281/zenodo.25253835"
+license: "CC-BY-4.0"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25253834"
+    description: "Concept DOI identifying all versions of this work."
 repository-code: "https://github.com/sean70tw/power-set-cardinality"
 abstract: >-
   This expository paper investigates the cardinality and
